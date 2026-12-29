@@ -7,9 +7,9 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
-    "start": "nodes server.js"
+    "start": "node server.js"
   },
   "dependencies": {
-    "sanitize-html": "^2.19.0"
+    "sanitize-html": "2.17.5"
   }
 }
