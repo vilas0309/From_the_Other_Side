@@ -21,3 +21,10 @@ export async function addNewSightings(sightingData) {
         throw new Error("Failed to add new sighting");
     }
 }
+
+// import { getdata } from "./getData.js"
+
+// export async function addNewSightings(sightingData) {
+//     const data = await getdata()
+//     data.push(sightingData)
+// }

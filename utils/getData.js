@@ -14,3 +14,9 @@ export async function getdata(){
 
     // return "This from getData.js"
 }
+
+// import sightings from "../data/data.json" with { type: "json" }
+
+// export async function getdata(){
+//     return sightings
+// }

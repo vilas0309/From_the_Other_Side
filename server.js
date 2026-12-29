@@ -4,7 +4,7 @@ import {handleGet} from "./handlers/routehandlers.js"
 import {handlePost} from "./handlers/routehandlers.js"
 import {handleNews} from "./handlers/routehandlers.js"
 
-const PORT = 8000
+const PORT = process.env.PORT || 8000
 const __dirname = import.meta.dirname
 // console.log(await getdata())
 
